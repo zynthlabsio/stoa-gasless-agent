@@ -1,0 +1,11 @@
+# Secrets and run artifacts — never commit these.
+.env
+.env.*
+*.key
+*.pem
+signature.json
+signed-payload.json
+result.json
+node_modules/
+dist/
+.DS_Store

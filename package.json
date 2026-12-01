@@ -1,0 +1,1 @@
+{"dependencies":{"viem":"^2.x"},"description":"Agent that pays a Stoa agent service gaslessly on Robinhood Chain (x402 / EIP-3009).","devDependencies":{"tsx":"^4.x","typescript":"^5.x"},"name":"stoa-gasless-agent","private":false,"scripts":{"probe":"tsx src/client.ts"},"type":"module","version":"0.1.0"}
